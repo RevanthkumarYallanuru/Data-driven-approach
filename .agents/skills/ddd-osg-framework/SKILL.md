@@ -103,6 +103,7 @@ Each phase folder (`<stage>/<step number> <step name>/`) has exactly two subfold
 - Never fill `People` checks (leave `Met` & `Out of` empty, write `NEEDS PEOPLE`).
 - Never fabricate token counts, runtime minutes, budgets, or time limits; leave open if unmeasured or unset.
 - Always recalculate `.xlsx` workbooks with Excel/LibreOffice and report the exact cached result.
+- On every scorecard `Result` sheet, preserve the `Item` labels in `B7:B10` and write metadata ONLY into the blue `Value` cells `C7:C10` (`C7` = short scorecard version `1.01`/`1.02`/`1.03`, `C8` = short model name e.g. `Gemini Helium` or `Gemini Neon`, `C9` = actual date `YYYY-MM-DD`, `C10` = `Revanth`).
 
 ## 5. Additional Resources
 - For adapting the OSG parameters, links, and tests to **all 8 DDD Stages & 46 Steps**, read [PHASE_ADAPTATION.md](PHASE_ADAPTATION.md).

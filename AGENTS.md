@@ -19,3 +19,4 @@
 ## Quality Gates & Skill
 - Use the workspace skill `.agents/skills/ddd-osg-framework/SKILL.md` for researching, designing OSG packages, preparing/recalculating scorecards, running isolated Prompt 1/2/3 sessions (Prompt 3 on a different model), and validating deliverables.
 - Never alter scorecard formulas, targets, or weights. Leave `People` checks empty (`NEEDS PEOPLE`), keep `Reviewed by` as `NOT REVIEWED`, and recalculate `.xlsx` scorecards via Excel before reporting results.
+- On every scorecard `Result` tab, NEVER overwrite the `Item` labels in `B7:B10` (`OSG version` / `Document version`, `Scored by`, `Date scored`, `Run number`). Always write metadata into the blue `Value` cells **`C7:C10`**: `C7` = short scorecard version (`1.01`, `1.02`, `1.03`, etc.), `C8` = short model name only (e.g., `Gemini Helium` or `Gemini Neon`), `C9` = actual date (`YYYY-MM-DD`), `C10` = `Revanth`.
