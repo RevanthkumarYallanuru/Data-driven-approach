@@ -1,0 +1,9 @@
+# Ignore Microsoft Office temporary lock files
+~$*
+*.tmp
+
+# OS & Python cache files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
