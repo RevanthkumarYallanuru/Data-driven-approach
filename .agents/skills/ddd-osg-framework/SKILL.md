@@ -1,38 +1,38 @@
 ---
 name: ddd-osg-framework
 description: >-
-  Run, adapt, research, and validate any stage or phase of the 8-stage, 46-step
+  Run, adapt, research, and validate any phase or step of the 8-phase, 46-step
   Data-Driven Development (DDD) Lifecycle using the Output Schema Graph (OSG)
   7-artifact pattern and dual Excel scorecard quality gates. Use when researching
-  a DDD phase topic, designing phase parameters or an OSG template, building or
+  a DDD step topic, designing step parameters or an OSG template, building or
   validating OSG/output scorecards, running Prompts 1/2/3 independently, or
   organizing files into documents/ and final outputs/.
 ---
 
 # DDD OSG Analysis, Research & Validation Framework
 
-Use this skill to apply the **Requirement Analysis OSG package** pattern consistently across all **8 stages and 46 phases** of the DDD Lifecycle.
+Use this skill to apply the **Requirement Analysis OSG package** pattern consistently across all **8 phases and 46 steps** of the DDD Lifecycle (**8 Phases**: `01 Discover`–`08 Release`; **46 Steps** inside them).
 
-## 1. The Universal 7-Artifact Pattern (Per Phase)
+## 1. The Universal 7-Artifact Pattern (Per Step)
 
-Every phase uses the same 7+1 artifact structure:
+Every step uses the same 7+1 artifact structure:
 
 | # | Artifact | Role | Reused or New Per Project |
 | :-: | :--- | :--- | :--- |
-| 0 | `0 Student guide.docx` | Method manual: parameters, sub-parameters, value rules, cross-table links (`R1–Rn`) | Reusable per phase |
-| 1 | `1 Output schema graph (OSG).docx` | Empty master template: visual graph + filling rules + empty tables (Sections 1–9) | Reusable per phase |
+| 0 | `0 Student guide.docx` | Method manual: parameters, sub-parameters, value rules, cross-table links (`R1–Rn`) | Reusable per step |
+| 1 | `1 Output schema graph (OSG).docx` | Empty master template: visual graph + filling rules + empty tables (Sections 1–9) | Reusable per step |
 | 2 | `2 OSG scorecard.xlsx` | Validates the **empty OSG template** before filling (`Result`, `Checks`, `Counts`) | Scored per OSG version |
-| 3 | `3 Prompt 1 - score the OSG.docx` | Strict independent reviewer prompt for the empty OSG (Parts A–D) | Reusable per phase |
-| 4 | `4 Prompt 2 - fill the OSG.docx` | Analyst prompt that fills the OSG from **only** the phase's source inputs | Reusable per phase |
-| 5 | `5 <Phase> - <Project> vX.Y.docx` | The filled **Output Document** (the deliverable passed to downstream phases) | New per project |
+| 3 | `3 Prompt 1 - score the OSG.docx` | Strict independent reviewer prompt for the empty OSG (Parts A–D) | Reusable per step |
+| 4 | `4 Prompt 2 - fill the OSG.docx` | Analyst prompt that fills the OSG from **only** the step's source inputs | Reusable per step |
+| 5 | `5 <Step> - <Project> vX.Y.docx` | The filled **Output Document** (the deliverable passed to downstream steps) | New per project |
 | 6 | `6 Output document scorecard.xlsx` | Validates the **filled Output Document** against the source (`Result`, `Checks`, `Counts`) | Scored per output version |
-| 7 | `7 Prompt 3 - score the output document.docx` | Strict independent reviewer prompt (run on a **different model** from Prompt 2) | Reusable per phase |
+| 7 | `7 Prompt 3 - score the output document.docx` | Strict independent reviewer prompt (run on a **different model** from Prompt 2) | Reusable per step |
 
 > **Core rule:** The Graph and Template in item `1` hold the exact same structure in two forms. Never change tables without updating the graph (if the graph is a static PNG, flag it to the user instead of silently diverging).
 
-## 2. Folder Standard Inside Every Phase Folder
+## 2. Folder Standard Inside Every Step Folder
 
-Each phase folder (`<stage>/<step number> <step name>/`) has exactly two subfolders:
+Each step folder (`<phase>/<step number> <step name>/`) has exactly two subfolders:
 
 - **`documents/`** — Working & intermediate files generated during processing:
   - Input copies/pointers, topic research notes, competitor/standard notes
@@ -43,7 +43,7 @@ Each phase folder (`<stage>/<step number> <step name>/`) has exactly two subfold
 - **`final outputs/`** — **Only the 4 frozen, validated final documents** after all prompts and checks pass:
   1. `1 Output schema graph (OSG) - final.docx` *(validated template version used)*
   2. `2 OSG scorecard - final.xlsx` *(completed, Excel-recalculated, `Green`)*
-  3. `5 <Phase Name> - <Project> vX.Y.docx` *(frozen Output Document, `Reviewed by` signed off)*
+  3. `5 <Step Name> - <Project> vX.Y.docx` *(frozen Output Document, `Reviewed by` signed off)*
   4. `6 Output document scorecard - final.xlsx` *(completed, Excel-recalculated, `Green`)*
 
 ## 3. End-to-End Execution & Research Workflow
@@ -106,4 +106,4 @@ Each phase folder (`<stage>/<step number> <step name>/`) has exactly two subfold
 - On every scorecard `Result` sheet, preserve the `Item` labels in `B7:B10` and write metadata ONLY into the blue `Value` cells `C7:C10` (`C7` = short scorecard version `1.01`/`1.02`/`1.03`, `C8` = short model name e.g. `Gemini Helium` or `Gemini Neon`, `C9` = actual date `YYYY-MM-DD`, `C10` = `Revanth`).
 
 ## 5. Additional Resources
-- For adapting the OSG parameters, links, and tests to **all 8 DDD Stages & 46 Steps**, read [PHASE_ADAPTATION.md](PHASE_ADAPTATION.md).
+- For adapting the OSG parameters, links, and tests to **all 8 DDD Phases & 46 Steps**, read [PHASE_ADAPTATION.md](PHASE_ADAPTATION.md).
